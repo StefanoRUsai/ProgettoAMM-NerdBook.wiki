@@ -15,7 +15,7 @@ Un utente registrato ha associati una serie di dati personali (nome, cognome, da
 
 Ogni utente registrato ha una bacheca, che mostra una serie di post. I post sono formati da:
 1. Un messaggio
-2. Un allegato opzionale, che può essere un link o una immagine, entrambi da specificare come URL. 
+2. Un allegato opzionale, che può essere un link o una immagine, entrambi da specificare come URL.
 Un utente registrato può inserire dei post nella sua bacheca o in quella dei suoi amici. Nel caso un utente visiti la bacheca di un altro utente che non è nella lista dei suoi amici, l’applicazione gli permetterà di stringere amicizia. Non è prevista una conferma dell’amicizia. 
 Una volta stretta l’amicizia, l’utente potrà inserire dei post in bacheca. 
 
