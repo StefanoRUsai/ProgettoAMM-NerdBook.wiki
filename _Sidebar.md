@@ -1,2 +1,0 @@
-Specifiche Progetto
-Milestone 1
