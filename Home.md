@@ -1,5 +1,7 @@
-Specifiche del progetto
-Nerdbook
+# **Specifiche del progetto**
+
+## Nerdbook
+
 L’applicazione web da sviluppare è un social network semplificato, che permetta agli utenti di stringere amicizie e di creare e gestire dei gruppi. Si avranno due tipologie di utenti:
 Utenti registrati, che possono inserire informazioni personali, stringere amicizia con altri utenti, creare e gestire dei gruppi, inserire post nella sua bacheca o quella degli amici.
 L’amministratore, che può cancellare i post da qualsiasi bacheca e cancellare qualsiasi gruppo.
@@ -17,5 +19,5 @@ I gruppi permettono di raccogliere degli utenti, che non siano necessariamente a
 Un utente si iscrive spontaneamente visitando la bacheca del gruppo e richiedendo l’iscrizione. Non è prevista la conferma dell’iscrizione dagli altri appartenenti al gruppo. 
 Il gruppo viene fondato da un utente, che è l’unico, oltre all’amministratore, che può cancellarlo. Una volta cancellato, anche tutti i post del gruppo sono eliminati. 
 
-Amministratore
+### Amministratore
 L’amministratore è un utente speciale che può cancellare i contenuti ritenuti non appropriati. Per questo può cancellare post di qualsiasi utente e qualsiasi gruppo. 
