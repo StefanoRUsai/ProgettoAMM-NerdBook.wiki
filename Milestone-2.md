@@ -49,7 +49,7 @@ Per il momento, non considerate la barra di ricerca.
 
 ### Login
 
-![](http://moodle.unica.it/pluginfile.php/41024/mod_page/content/8/Senzanome.png)
+![](https://lh5.googleusercontent.com/yTEiFxlNcFVajOeUo_axFVR87YTx1GkuVyZk7ChGAcrVhqAK8JCNsp3b6iXwD98WCWnFBKoyBO_ELh3rFHvsWtP7Xf4gfftIX10vSqub8NgF16AZ9YLmy2nQ0_WK8oo4-mz3DTI)
 
 ### Profilo
 ![](https://lh6.googleusercontent.com/jqkuMXr44iaPdf6ABhc2OFI2EqfSVkAFjKF0q9Dc1apMospGpioekPkXipZ8_EVpyWsFfN1AZvWQxUE7x-K8JXAp8zURc8VxhiKOkFU-u56IAcXQ9LZ5Sj_FWmMgAgVHYnZYyrI)
