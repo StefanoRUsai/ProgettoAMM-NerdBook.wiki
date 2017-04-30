@@ -32,9 +32,11 @@ Fate attenzione alla leggibilità ed alla gradevolezza degli stili.
 
 Scrivere delle regole CSS che permettano alla struttura della pagina bacheca.html di essere visualizzata come nella seguente figura. 
 In particolare:
-Avete libertà sui colori e tipi di font. Non è quindi necessario che sia in bianco e nero, quello che vedete è solo una bozza. Gli stili che vedete sono anzi sconsigliati (per esempio il font è bruttissimo). 
-Vi viene richiesto di individuare quelle che nella bozza sarebbero immagini decorative (da non inserire nell’HTML) dalle immagini che portano informazione. Le immagini decorative devono essere inserite in modo opzionale tramite CSS (cioè se lo fate correttamente vi daremo uno 0.1 in più, se non lo fate potete prendere comunque il massimo).  Qualsiasi sia la vostra scelta, vi viene richiesto di isolare le regole in fondo al file CSS ed inserire un breve commento dove spiegate perché alcune immagini siano decorative e perché le altre non lo siano. 
-Non considerate il form di ricerca e quello per l’inserimento di un nuovo post per i il momento
+* Avete libertà sui colori e tipi di font. Non è quindi necessario che sia in bianco e nero, quello che vedete è solo una bozza. Gli stili che vedete sono anzi sconsigliati (per esempio il font è bruttissimo). 
+* Vi viene richiesto di individuare quelle che nella bozza sarebbero immagini decorative (da non inserire nell’HTML) dalle immagini che portano informazione. Le immagini decorative devono essere inserite in modo opzionale tramite CSS (cioè se lo fate correttamente vi daremo uno 0.1 in più, se non lo fate potete prendere comunque il massimo).  Qualsiasi sia la vostra scelta, vi viene richiesto di isolare le regole in fondo al file CSS ed inserire un breve commento dove spiegate perché alcune immagini siano decorative e perché le altre non lo siano. 
+* Non considerate il form di ricerca e quello per l’inserimento di un nuovo post per i il momento
+
+![](http://moodle.unica.it/pluginfile.php/41024/mod_page/content/8/Senzanome.png)
 
 ## Task 5
 
@@ -47,7 +49,10 @@ Per il momento, non considerate la barra di ricerca.
 
 ### Login
 
+![](http://moodle.unica.it/pluginfile.php/41024/mod_page/content/8/Senzanome.png)
+
 ### Profilo
+![](https://lh6.googleusercontent.com/jqkuMXr44iaPdf6ABhc2OFI2EqfSVkAFjKF0q9Dc1apMospGpioekPkXipZ8_EVpyWsFfN1AZvWQxUE7x-K8JXAp8zURc8VxhiKOkFU-u56IAcXQ9LZ5Sj_FWmMgAgVHYnZYyrI)
 
 ## Task 6
 
